@@ -1,13 +1,13 @@
 {
-  "ok": true,
-  "since": "2026-12-03T19:07:11+00:00",
+  "ok": false,
+  "since": "2026-12-15T13:34:21+00:00",
   "data_updated": "2026-12-10T07:11:33+00:00",
   "bays": 6598,
-  "failed_layers": 0,
-  "error": null,
+  "failed_layers": 6,
+  "error": "HTTPSConnectionPool(host='gis.cityofadelaide.com.au', port=443): Read timed out. (read timeout=30)",
   "unreadable_hours": 18,
   "timed_bays": 4791,
   "unreadable_bays": 47,
-  "checked": "2026-12-14T07:14:17+00:00",
+  "checked": "2026-12-15T13:34:21+00:00",
   "kept_layers": []
 }
