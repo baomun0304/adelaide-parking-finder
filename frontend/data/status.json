@@ -1,13 +1,13 @@
 {
-  "ok": false,
-  "since": "2026-12-16T23:36:35+00:00",
+  "ok": true,
+  "since": "2026-12-17T21:32:59+00:00",
   "data_updated": "2026-12-16T08:11:04+00:00",
   "bays": 6608,
-  "failed_layers": 35,
-  "error": "Token Required",
+  "failed_layers": 0,
+  "error": null,
   "unreadable_hours": 18,
   "timed_bays": 4801,
   "unreadable_bays": 47,
-  "checked": "2026-12-16T23:36:35+00:00",
+  "checked": "2026-12-17T21:32:59+00:00",
   "kept_layers": []
 }
